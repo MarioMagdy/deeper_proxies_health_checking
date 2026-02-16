@@ -1,0 +1,7 @@
+/.env
+/docs
+/output
+/prompt.md
+/proxies_.json
+/run.log.jsonl
+/updates.md
